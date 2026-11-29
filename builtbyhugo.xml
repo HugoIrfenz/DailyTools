@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Dua kecamatan punya nama sama, terus angka dari dua CSV malah kegabung. Buat join data publik, pakai kode wilayah dari versi referensi yang sama. Kalau ada pemekaran, tandai perubahan batas sebelum bandingin angka antar tahun.</title>
+      <description>Dua kecamatan punya nama sama, terus angka dari dua CSV malah kegabung. Buat join data publik, pakai kode wilayah dari versi referensi yang sama. Kalau ada pemekaran, tandai perubahan batas sebelum bandingin angka antar tahun.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-11-29</link>
+      <guid isPermaLink="false">builtbyhugo-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:34:36 GMT</pubDate>
+    </item>
+    <item>
       <title>Order jam 00.05 WIB malah masuk laporan kemarin. Hitung start dan end hari di Asia/Jakarta, convert ke UTC, lalu query created_at &gt;= start AND created_at &lt; end. Order tepat tengah malam cuma masuk satu laporan.</title>
       <description>Order jam 00.05 WIB malah masuk laporan kemarin. Hitung start dan end hari di Asia/Jakarta, convert ke UTC, lalu query created_at &gt;= start AND created_at &lt; end. Order tepat tengah malam cuma masuk satu laporan.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-11-28</link>

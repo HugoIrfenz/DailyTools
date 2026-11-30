@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Rolling deploy pas user lagi download CSV, koneksinya putus karena proses Go langsung exit. Set readiness ke false, lalu drain request aktif pakai Server.Shutdown dengan deadline yang muat di termination grace period.</title>
+      <description>Rolling deploy pas user lagi download CSV, koneksinya putus karena proses Go langsung exit. Set readiness ke false, lalu drain request aktif pakai Server.Shutdown dengan deadline yang muat di termination grace period.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-11-30</link>
+      <guid isPermaLink="false">builtbyhugo-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 12:41:53 GMT</pubDate>
+    </item>
+    <item>
       <title>Dua kecamatan punya nama sama, terus angka dari dua CSV malah kegabung. Buat join data publik, pakai kode wilayah dari versi referensi yang sama. Kalau ada pemekaran, tandai perubahan batas sebelum bandingin angka antar tahun.</title>
       <description>Dua kecamatan punya nama sama, terus angka dari dua CSV malah kegabung. Buat join data publik, pakai kode wilayah dari versi referensi yang sama. Kalau ada pemekaran, tandai perubahan batas sebelum bandingin angka antar tahun.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-11-29</link>

@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Hex Codec](tools/hex-codec/README.md) | Encode binary data as hex or decode ASCII hex into binary | Python 3.9+, no dependencies |
 | [CSV Trim](tools/csv-trim/README.md) | Strip surrounding Unicode whitespace from CSV fields | Python 3.9+, no dependencies |
 | [CSV Tail](tools/csv-tail/README.md) | Print a CSV header and the last N data records | Python 3.9+, no dependencies |
 | [Text Indent](tools/text-indent/README.md) | Prefix logical text lines with optional blank-line skipping | Python 3.9+, no dependencies |

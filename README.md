@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSON Keys](tools/json-keys/README.md) | List top-level JSON object keys as JSON strings | Python 3.9+, no dependencies |
 | [Hex Codec](tools/hex-codec/README.md) | Encode binary data as hex or decode ASCII hex into binary | Python 3.9+, no dependencies |
 | [CSV Trim](tools/csv-trim/README.md) | Strip surrounding Unicode whitespace from CSV fields | Python 3.9+, no dependencies |
 | [CSV Tail](tools/csv-tail/README.md) | Print a CSV header and the last N data records | Python 3.9+, no dependencies |

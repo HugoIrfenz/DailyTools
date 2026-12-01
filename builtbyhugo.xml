@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Dashboard cuma nampilin invoice unpaid, tapi tabelnya mayoritas paid. Coba partial index di due_at dengan WHERE status = 'unpaid'. Cocokin filter query-nya dan cek EXPLAIN biar kelihatan index itu beneran kepakai.</title>
+      <description>Dashboard cuma nampilin invoice unpaid, tapi tabelnya mayoritas paid. Coba partial index di due_at dengan WHERE status = 'unpaid'. Cocokin filter query-nya dan cek EXPLAIN biar kelihatan index itu beneran kepakai.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-01</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 12:08:11 GMT</pubDate>
+    </item>
+    <item>
       <title>Rolling deploy pas user lagi download CSV, koneksinya putus karena proses Go langsung exit. Set readiness ke false, lalu drain request aktif pakai Server.Shutdown dengan deadline yang muat di termination grace period.</title>
       <description>Rolling deploy pas user lagi download CSV, koneksinya putus karena proses Go langsung exit. Set readiness ke false, lalu drain request aktif pakai Server.Shutdown dengan deadline yang muat di termination grace period.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-11-30</link>

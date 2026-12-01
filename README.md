@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Row Count](tools/csv-row-count/README.md) | Count CSV records with optional header exclusion | Python 3.9+, no dependencies |
 | [Text Slice](tools/text-slice/README.md) | Extract Python-style slices of Unicode code points | Python 3.9+, no dependencies |
 | [JSON Keys](tools/json-keys/README.md) | List top-level JSON object keys as JSON strings | Python 3.9+, no dependencies |
 | [Hex Codec](tools/hex-codec/README.md) | Encode binary data as hex or decode ASCII hex into binary | Python 3.9+, no dependencies |

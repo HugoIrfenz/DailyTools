@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Progress bar CLI kelihatan bagus di terminal, terus ikut nyampah pas output dipipe ke jq. Tulis JSON ke stdout, progress ke stderr, dan animasi cuma kalau stderr nyambung ke terminal. Output yang sama jadi enak buat manusia dan script.</title>
+      <description>Progress bar CLI kelihatan bagus di terminal, terus ikut nyampah pas output dipipe ke jq. Tulis JSON ke stdout, progress ke stderr, dan animasi cuma kalau stderr nyambung ke terminal. Output yang sama jadi enak buat manusia dan script.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-02</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 12:15:51 GMT</pubDate>
+    </item>
+    <item>
       <title>Dashboard cuma nampilin invoice unpaid, tapi tabelnya mayoritas paid. Coba partial index di due_at dengan WHERE status = 'unpaid'. Cocokin filter query-nya dan cek EXPLAIN biar kelihatan index itu beneran kepakai.</title>
       <description>Dashboard cuma nampilin invoice unpaid, tapi tabelnya mayoritas paid. Coba partial index di due_at dengan WHERE status = 'unpaid'. Cocokin filter query-nya dan cek EXPLAIN biar kelihatan index itu beneran kepakai.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-01</link>

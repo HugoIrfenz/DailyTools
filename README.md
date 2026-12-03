@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSON Values](tools/json-values/README.md) | Print top-level JSON object values as JSON Lines | Python 3.9+, no dependencies |
 | [CSV Drop Empty](tools/csv-drop-empty/README.md) | Remove CSV records containing only empty or whitespace fields | Python 3.9+, no dependencies |
 | [CSV Row Count](tools/csv-row-count/README.md) | Count CSV records with optional header exclusion | Python 3.9+, no dependencies |
 | [Text Slice](tools/text-slice/README.md) | Extract Python-style slices of Unicode code points | Python 3.9+, no dependencies |

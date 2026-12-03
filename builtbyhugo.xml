@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Dashboard polling tiap 10 detik, payload 200 KB padahal isinya jarang berubah. Pakai ETag dan balikin 304 kalau If-None-Match cocok. Ambil ETag dari versi data biar bisa cek sebelum render ulang JSON.</title>
+      <description>Dashboard polling tiap 10 detik, payload 200 KB padahal isinya jarang berubah. Pakai ETag dan balikin 304 kalau If-None-Match cocok. Ambil ETag dari versi data biar bisa cek sebelum render ulang JSON.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-03</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:55:40 GMT</pubDate>
+    </item>
+    <item>
       <title>Progress bar CLI kelihatan bagus di terminal, terus ikut nyampah pas output dipipe ke jq. Tulis JSON ke stdout, progress ke stderr, dan animasi cuma kalau stderr nyambung ke terminal. Output yang sama jadi enak buat manusia dan script.</title>
       <description>Progress bar CLI kelihatan bagus di terminal, terus ikut nyampah pas output dipipe ke jq. Tulis JSON ke stdout, progress ke stderr, dan animasi cuma kalau stderr nyambung ke terminal. Output yang sama jadi enak buat manusia dan script.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-02</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-19</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 12:49:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hey everyone, meow</title>
-      <description>Hey everyone, meow</description>
-      <link>https://x.com/builtbyhugo#test</link>
-      <guid isPermaLink="false">builtbyhugo-connection-test-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:47:16 GMT</pubDate>
     </item>
   </channel>
 </rss>

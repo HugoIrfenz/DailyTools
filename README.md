@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Date Shift](tools/date-shift/README.md) | Shift an ISO calendar date by a signed number of days | Python 3.9+, no dependencies |
 | [Line Lengths](tools/line-lengths/README.md) | Report Unicode code-point lengths per line with optional filtering | Python 3.9+, no dependencies |
 | [Text Case](tools/text-case/README.md) | Change Unicode letter case in UTF-8 text | Python 3.9+, no dependencies |
 | [Date Diff](tools/date-diff/README.md) | Calculate signed calendar-day differences between ISO dates | Python 3.9+, no dependencies |

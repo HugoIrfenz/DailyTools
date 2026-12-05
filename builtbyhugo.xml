@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Tool Go buat resize 2.000 foto, satu goroutine per file bikin RAM jebol. Batasi jumlah worker dan masukin path file aja ke queue. Decode di dalam worker, biar foto yang masih antre belum makan RAM buat pixel buffer.</title>
+      <description>Tool Go buat resize 2.000 foto, satu goroutine per file bikin RAM jebol. Batasi jumlah worker dan masukin path file aja ke queue. Decode di dalam worker, biar foto yang masih antre belum makan RAM buat pixel buffer.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-05</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:37:26 GMT</pubDate>
+    </item>
+    <item>
       <title>Order udah ke-commit, proses keburu mati sebelum publish event. Simpan order &amp; row outbox di satu transaction Postgres. Worker kirim belakangan, consumer dedup pakai event ID. Crash sebelum outbox ditandai sent bisa bikin event kekirim dua kali.</title>
       <description>Order udah ke-commit, proses keburu mati sebelum publish event. Simpan order &amp; row outbox di satu transaction Postgres. Worker kirim belakangan, consumer dedup pakai event ID. Crash sebelum outbox ditandai sent bisa bikin event kekirim dua kali.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-04</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-21</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-21</guid>
       <pubDate>Sat, 21 Nov 2026 12:54:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tool Go buat rekap log JSONL mulai makan RAM pas file tembus 5 GB. Parse per baris dan simpan counter aja. Kalau pakai bufio.Scanner, set batas panjang baris dan cek scanner.Err() biar hasil yang kepotong nggak dikira lengkap.</title>
-      <description>Tool Go buat rekap log JSONL mulai makan RAM pas file tembus 5 GB. Parse per baris dan simpan counter aja. Kalau pakai bufio.Scanner, set batas panjang baris dan cek scanner.Err() biar hasil yang kepotong nggak dikira lengkap.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-11-20</link>
-      <guid isPermaLink="false">builtbyhugo-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 12:26:38 GMT</pubDate>
     </item>
   </channel>
 </rss>

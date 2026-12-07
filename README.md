@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Dedupe](tools/csv-dedupe/README.md) | Remove duplicate complete CSV records while retaining first occurrence | Python 3.9+, no dependencies |
 | [URL Path Codec](tools/url-path-codec/README.md) | Percent-encode or strictly decode a UTF-8 URL path component | Python 3.9+, no dependencies |
 | [Line Sort](tools/line-sort/README.md) | Sort UTF-8 logical lines lexicographically by Unicode code points | Python 3.9+, no dependencies |
 | [URL Resolve](tools/url-resolve/README.md) | Resolve relative URL references against an HTTP(S) base without network requests | Python 3.9+, no dependencies |

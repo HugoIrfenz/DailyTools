@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Mau rename kolom Postgres pas rolling deploy? Pod lama masih baca nama lama. Tambah kolom baru, rollout dual write, baru backfill. Pindah read setelah data sinkron, lalu drop kolom lama setelah semua pembaca lama berhenti.</title>
+      <description>Mau rename kolom Postgres pas rolling deploy? Pod lama masih baca nama lama. Tambah kolom baru, rollout dual write, baru backfill. Pindah read setelah data sinkron, lalu drop kolom lama setelah semua pembaca lama berhenti.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-08</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:41:44 GMT</pubDate>
+    </item>
+    <item>
       <title>Grafik PM2.5 turun ke nol pas sensor offline. Simpan bacaan yang hilang sebagai NULL dan tampilkan jumlah sampel bareng rata-rata per jam. Rata-rata dari 2 bacaan kelihatan meyakinkan sampai dibandingin sama jam yang punya 60 bacaan.</title>
       <description>Grafik PM2.5 turun ke nol pas sensor offline. Simpan bacaan yang hilang sebagai NULL dan tampilkan jumlah sampel bareng rata-rata per jam. Rata-rata dari 2 bacaan kelihatan meyakinkan sampai dibandingin sama jam yang punya 60 bacaan.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-06</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-23</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 12:55:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>User buka page 2 pas transaksi baru masuk. OFFSET bisa bikin row terakhir page 1 muncul lagi. Buat list newest-first di Postgres, pakai cursor (created_at, id) dari row terakhir. ID jadi tie-breaker kalau timestamp-nya sama.</title>
-      <description>User buka page 2 pas transaksi baru masuk. OFFSET bisa bikin row terakhir page 1 muncul lagi. Buat list newest-first di Postgres, pakai cursor (created_at, id) dari row terakhir. ID jadi tie-breaker kalau timestamp-nya sama.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-11-22</link>
-      <guid isPermaLink="false">builtbyhugo-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 12:50:04 GMT</pubDate>
     </item>
   </channel>
 </rss>

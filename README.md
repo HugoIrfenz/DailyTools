@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Text Diff](tools/text-diff/README.md) | Compare two UTF-8 files with a unified line diff | Python 3.9+, no dependencies |
 | [JSON Array Length](tools/json-array-length/README.md) | Count top-level JSON array elements without printing their values | Python 3.9+, no dependencies |
 | [Line Frequency](tools/line-frequency/README.md) | Count exact UTF-8 logical lines and emit counts as JSON Lines | Python 3.9+, no dependencies |
 | [CSV Dedupe](tools/csv-dedupe/README.md) | Remove duplicate complete CSV records while retaining first occurrence | Python 3.9+, no dependencies |

@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Test retry di Go lolos lokal, tapi flaky di CI gara-gara time.Sleep(100ms). Pakai fake clock buat majuin backoff dan channel buat nunggu sinyal dari fake upstream. Urutan retry bisa dicek tanpa nebak kapan goroutine kebagian jalan.</title>
+      <description>Test retry di Go lolos lokal, tapi flaky di CI gara-gara time.Sleep(100ms). Pakai fake clock buat majuin backoff dan channel buat nunggu sinyal dari fake upstream. Urutan retry bisa dicek tanpa nebak kapan goroutine kebagian jalan.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-09</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:07:35 GMT</pubDate>
+    </item>
+    <item>
       <title>Mau rename kolom Postgres pas rolling deploy? Pod lama masih baca nama lama. Tambah kolom baru, rollout dual write, baru backfill. Pindah read setelah data sinkron, lalu drop kolom lama setelah semua pembaca lama berhenti.</title>
       <description>Mau rename kolom Postgres pas rolling deploy? Pod lama masih baca nama lama. Tambah kolom baru, rollout dual write, baru backfill. Pindah read setelah data sinkron, lalu drop kolom lama setelah semua pembaca lama berhenti.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-08</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-24</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 12:20:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>Endpoint Go harus bales dalam 800 ms, tapi upstream kadang perlu retry. Pakai satu context deadline buat semua attempt, plus timeout per attempt yang lebih pendek. Sisain waktu buat nulis response sebelum deadline request.</title>
-      <description>Endpoint Go harus bales dalam 800 ms, tapi upstream kadang perlu retry. Pakai satu context deadline buat semua attempt, plus timeout per attempt yang lebih pendek. Sisain waktu buat nulis response sebelum deadline request.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-11-23</link>
-      <guid isPermaLink="false">builtbyhugo-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 12:55:36 GMT</pubDate>
     </item>
   </channel>
 </rss>

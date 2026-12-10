@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Replace](tools/csv-replace/README.md) | Replace exact field values in one named CSV column | Python 3.9+, no dependencies |
 | [UUID Generate](tools/uuid-generate/README.md) | Generate random version-4 UUIDs as one lowercase UUID per line | Python 3.9+, no dependencies |
 | [CSV Add Column](tools/csv-add-column/README.md) | Append a named constant-value column to CSV records | Python 3.9+, no dependencies |
 | [Text Diff](tools/text-diff/README.md) | Compare two UTF-8 files with a unified line diff | Python 3.9+, no dependencies |

@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Dua orang edit draft yang sama, save terakhir diam-diam nimpa edit pertama. Di Postgres, pakai UPDATE ... WHERE id = $1 AND version = $2 sambil naikin version. Kalau 0 row ke-update, balikin 409 biar user bisa cek versi terbaru.</title>
+      <description>Dua orang edit draft yang sama, save terakhir diam-diam nimpa edit pertama. Di Postgres, pakai UPDATE ... WHERE id = $1 AND version = $2 sambil naikin version. Kalau 0 row ke-update, balikin 409 biar user bisa cek versi terbaru.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-10</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 12:49:41 GMT</pubDate>
+    </item>
+    <item>
       <title>Test retry di Go lolos lokal, tapi flaky di CI gara-gara time.Sleep(100ms). Pakai fake clock buat majuin backoff dan channel buat nunggu sinyal dari fake upstream. Urutan retry bisa dicek tanpa nebak kapan goroutine kebagian jalan.</title>
       <description>Test retry di Go lolos lokal, tapi flaky di CI gara-gara time.Sleep(100ms). Pakai fake clock buat majuin backoff dan channel buat nunggu sinyal dari fake upstream. Urutan retry bisa dicek tanpa nebak kapan goroutine kebagian jalan.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-09</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-25</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 12:25:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CLI mau rename 500 file, tapi dua file bisa dapet nama tujuan yang sama. Gua pilih cek bentrok di semua target saat dry run dan tetap larang overwrite pas apply. Isi folder bisa berubah setelah preview.</title>
-      <description>CLI mau rename 500 file, tapi dua file bisa dapet nama tujuan yang sama. Gua pilih cek bentrok di semua target saat dry run dan tetap larang overwrite pas apply. Isi folder bisa berubah setelah preview.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-11-24</link>
-      <guid isPermaLink="false">builtbyhugo-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:20:43 GMT</pubDate>
     </item>
   </channel>
 </rss>

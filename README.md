@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [File Hash](tools/file-hash/README.md) | Calculate a SHA-256 digest of one file or binary stdin in chunks | Python 3.9+, no dependencies |
 | [Line Strip](tools/line-strip/README.md) | Remove surrounding Unicode whitespace from each UTF-8 logical line | Python 3.9+, no dependencies |
 | [JSON Type](tools/json-type/README.md) | Report the type of a top-level JSON value without printing its contents | Python 3.9+, no dependencies |
 | [CSV Replace](tools/csv-replace/README.md) | Replace exact field values in one named CSV column | Python 3.9+, no dependencies |

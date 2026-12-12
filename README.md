@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Line Affix](tools/line-affix/README.md) | Add literal prefixes and suffixes to UTF-8 logical lines | Python 3.9+, no dependencies |
 | [CSV Filter](tools/csv-filter/README.md) | Keep CSV records whose named column equals a literal string | Python 3.9+, no dependencies |
 | [File Hash](tools/file-hash/README.md) | Calculate a SHA-256 digest of one file or binary stdin in chunks | Python 3.9+, no dependencies |
 | [Line Strip](tools/line-strip/README.md) | Remove surrounding Unicode whitespace from each UTF-8 logical line | Python 3.9+, no dependencies |

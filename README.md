@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Line Join](tools/line-join/README.md) | Join UTF-8 logical lines using a literal separator | Python 3.9+, no dependencies |
 | [CSV Number](tools/csv-number/README.md) | Append a consecutive row-number column to CSV data records | Python 3.9+, no dependencies |
 | [Line Affix](tools/line-affix/README.md) | Add literal prefixes and suffixes to UTF-8 logical lines | Python 3.9+, no dependencies |
 | [CSV Filter](tools/csv-filter/README.md) | Keep CSV records whose named column equals a literal string | Python 3.9+, no dependencies |

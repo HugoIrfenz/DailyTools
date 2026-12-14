@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Text Split](tools/text-split/README.md) | Split UTF-8 text by a literal separator into JSON string records | Python 3.9+, no dependencies |
 | [Base32 Codec](tools/base32-codec/README.md) | Encode binary stdin as padded Base32 or strictly decode Base32 text | Python 3.9+, no dependencies |
 | [Line Join](tools/line-join/README.md) | Join UTF-8 logical lines using a literal separator | Python 3.9+, no dependencies |
 | [CSV Number](tools/csv-number/README.md) | Append a consecutive row-number column to CSV data records | Python 3.9+, no dependencies |

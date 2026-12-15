@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [Lines to JSONL](tools/lines-to-jsonl/README.md) | Encode each UTF-8 logical text line as a JSON string record | Python 3.9+, no dependencies |
 | [CSV Reverse](tools/csv-reverse/README.md) | Reverse CSV data-record order while retaining the header | Python 3.9+, no dependencies |
 | [Text Split](tools/text-split/README.md) | Split UTF-8 text by a literal separator into JSON string records | Python 3.9+, no dependencies |
 | [Base32 Codec](tools/base32-codec/README.md) | Encode binary stdin as padded Base32 or strictly decode Base32 text | Python 3.9+, no dependencies |

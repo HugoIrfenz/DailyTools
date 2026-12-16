@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSONL Strings to Text](tools/jsonl-strings-to-text/README.md) | Decode JSON Lines string records into concatenated text lines | Python 3.9+, no dependencies |
 | [CSV Slice](tools/csv-slice/README.md) | Select a Python-style slice of CSV data records while retaining the header | Python 3.9+, no dependencies |
 | [Lines to JSONL](tools/lines-to-jsonl/README.md) | Encode each UTF-8 logical text line as a JSON string record | Python 3.9+, no dependencies |
 | [CSV Reverse](tools/csv-reverse/README.md) | Reverse CSV data-record order while retaining the header | Python 3.9+, no dependencies |

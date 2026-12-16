@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Metric latency pakai URL path mentah, jadi /orders/1 dan /orders/2 bikin time series sendiri. Pakai route template /orders/{id} buat label. Kalau perlu bedah satu request yang lambat, cari request_id di log atau trace.</title>
+      <description>Metric latency pakai URL path mentah, jadi /orders/1 dan /orders/2 bikin time series sendiri. Pakai route template /orders/{id} buat label. Kalau perlu bedah satu request yang lambat, cari request_id di log atau trace.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-16</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 12:21:56 GMT</pubDate>
+    </item>
+    <item>
       <title>Import CSV 100 ribu baris gagal gara-gara satu tanggal typo. Gua pilih COPY ke staging dengan kolom teks, simpan nomor baris, lalu validasi sebelum merge ke tabel utama. User bisa langsung tahu baris mana yang perlu dibenerin.</title>
       <description>Import CSV 100 ribu baris gagal gara-gara satu tanggal typo. Gua pilih COPY ke staging dengan kolom teks, simpan nomor baris, lalu validasi sebelum merge ke tabel utama. User bisa langsung tahu baris mana yang perlu dibenerin.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-14</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-29</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 12:34:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>Order jam 00.05 WIB malah masuk laporan kemarin. Hitung start dan end hari di Asia/Jakarta, convert ke UTC, lalu query created_at &gt;= start AND created_at &lt; end. Order tepat tengah malam cuma masuk satu laporan.</title>
-      <description>Order jam 00.05 WIB malah masuk laporan kemarin. Hitung start dan end hari di Asia/Jakarta, convert ke UTC, lalu query created_at &gt;= start AND created_at &lt; end. Order tepat tengah malam cuma masuk satu laporan.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-11-28</link>
-      <guid isPermaLink="false">builtbyhugo-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 12:41:49 GMT</pubDate>
     </item>
   </channel>
 </rss>

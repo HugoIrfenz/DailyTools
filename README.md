@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Header](tools/csv-header/README.md) | Emit CSV header names as ordered JSON strings | Python 3.9+, no dependencies |
 | [Byte Count](tools/byte-count/README.md) | Count binary stdin bytes incrementally | Python 3.9+, no dependencies |
 | [JSONL Strings to Text](tools/jsonl-strings-to-text/README.md) | Decode JSON Lines string records into concatenated text lines | Python 3.9+, no dependencies |
 | [CSV Slice](tools/csv-slice/README.md) | Select a Python-style slice of CSV data records while retaining the header | Python 3.9+, no dependencies |

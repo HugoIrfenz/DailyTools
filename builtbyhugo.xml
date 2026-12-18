@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>List transaksi makin panjang, pagination pakai OFFSET makin berat di halaman jauh. Gua pilih cursor dari (created_at, id) dengan index yang sama. Pakai id sebagai tie-breaker biar timestamp yang sama nggak bikin row ke-skip.</title>
+      <description>List transaksi makin panjang, pagination pakai OFFSET makin berat di halaman jauh. Gua pilih cursor dari (created_at, id) dengan index yang sama. Pakai id sebagai tie-breaker biar timestamp yang sama nggak bikin row ke-skip.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-18</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 12:57:30 GMT</pubDate>
+    </item>
+    <item>
       <title>Metric latency pakai URL path mentah, jadi /orders/1 dan /orders/2 bikin time series sendiri. Pakai route template /orders/{id} buat label. Kalau perlu bedah satu request yang lambat, cari request_id di log atau trace.</title>
       <description>Metric latency pakai URL path mentah, jadi /orders/1 dan /orders/2 bikin time series sendiri. Pakai route template /orders/{id} buat label. Kalau perlu bedah satu request yang lambat, cari request_id di log atau trace.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-16</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-11-30</link>
       <guid isPermaLink="false">builtbyhugo-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 12:41:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dua kecamatan punya nama sama, terus angka dari dua CSV malah kegabung. Buat join data publik, pakai kode wilayah dari versi referensi yang sama. Kalau ada pemekaran, tandai perubahan batas sebelum bandingin angka antar tahun.</title>
-      <description>Dua kecamatan punya nama sama, terus angka dari dua CSV malah kegabung. Buat join data publik, pakai kode wilayah dari versi referensi yang sama. Kalau ada pemekaran, tandai perubahan batas sebelum bandingin angka antar tahun.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-11-29</link>
-      <guid isPermaLink="false">builtbyhugo-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 12:34:36 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSONL to CSV](tools/jsonl-to-csv/README.md) | Convert flat JSON Lines objects to CSV with inferred or selected columns | Python 3.9+, no dependencies |
 | [JSONL Sort](tools/jsonl-sort/README.md) | Sort JSON Lines objects by a top-level scalar field | Python 3.9+, no dependencies |
 | [JSONL Filter](tools/jsonl-filter/README.md) | Keep JSON Lines objects whose top-level field matches a JSON value | Python 3.9+, no dependencies |
 | [Byte Frequency](tools/byte-frequency/README.md) | Count occurrences of each byte value in binary stdin | Python 3.9+, no dependencies |

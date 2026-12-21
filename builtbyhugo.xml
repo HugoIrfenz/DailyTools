@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>Worker antre ambil job dari Postgres, satu row lagi dikunci worker lain. Gua pakai FOR UPDATE SKIP LOCKED dalam transaction biar worker lanjut ke job lain. Tetap simpan status dan lease expiry supaya job bisa diambil lagi kalau worker mati.</title>
+      <description>Worker antre ambil job dari Postgres, satu row lagi dikunci worker lain. Gua pakai FOR UPDATE SKIP LOCKED dalam transaction biar worker lanjut ke job lain. Tetap simpan status dan lease expiry supaya job bisa diambil lagi kalau worker mati.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-21</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 12:43:48 GMT</pubDate>
+    </item>
+    <item>
       <title>Deploy Go API dari 4 ke 12 replica, koneksi Postgres ikut naik. Gua hitung budget koneksi per replica termasuk surge pas rollout, baru set MaxOpenConns. Kalau semua pod pegang pool gede, DB bisa kehabisan slot.</title>
       <description>Deploy Go API dari 4 ke 12 replica, koneksi Postgres ikut naik. Gua hitung budget koneksi per replica termasuk surge pas rollout, baru set MaxOpenConns. Kalau semua pod pegang pool gede, DB bisa kehabisan slot.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-20</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-12-02</link>
       <guid isPermaLink="false">builtbyhugo-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 12:15:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dashboard cuma nampilin invoice unpaid, tapi tabelnya mayoritas paid. Coba partial index di due_at dengan WHERE status = 'unpaid'. Cocokin filter query-nya dan cek EXPLAIN biar kelihatan index itu beneran kepakai.</title>
-      <description>Dashboard cuma nampilin invoice unpaid, tapi tabelnya mayoritas paid. Coba partial index di due_at dengan WHERE status = 'unpaid'. Cocokin filter query-nya dan cek EXPLAIN biar kelihatan index itu beneran kepakai.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-12-01</link>
-      <guid isPermaLink="false">builtbyhugo-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 12:08:11 GMT</pubDate>
     </item>
   </channel>
 </rss>

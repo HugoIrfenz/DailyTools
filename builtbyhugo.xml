@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>HTTP client Go buka koneksi baru terus pas response body nggak ditutup. Gua defer resp.Body.Close() setelah Do sukses. Kalau body kecil, baca sampai EOF biar koneksi bisa dipakai lagi. Untuk body besar, batasi read supaya nggak boros bandwidth.</title>
+      <description>HTTP client Go buka koneksi baru terus pas response body nggak ditutup. Gua defer resp.Body.Close() setelah Do sukses. Kalau body kecil, baca sampai EOF biar koneksi bisa dipakai lagi. Untuk body besar, batasi read supaya nggak boros bandwidth.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-22</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:23:03 GMT</pubDate>
+    </item>
+    <item>
       <title>Worker antre ambil job dari Postgres, satu row lagi dikunci worker lain. Gua pakai FOR UPDATE SKIP LOCKED dalam transaction biar worker lanjut ke job lain. Tetap simpan status dan lease expiry supaya job bisa diambil lagi kalau worker mati.</title>
       <description>Worker antre ambil job dari Postgres, satu row lagi dikunci worker lain. Gua pakai FOR UPDATE SKIP LOCKED dalam transaction biar worker lanjut ke job lain. Tetap simpan status dan lease expiry supaya job bisa diambil lagi kalau worker mati.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-21</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-12-03</link>
       <guid isPermaLink="false">builtbyhugo-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:55:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>Progress bar CLI kelihatan bagus di terminal, terus ikut nyampah pas output dipipe ke jq. Tulis JSON ke stdout, progress ke stderr, dan animasi cuma kalau stderr nyambung ke terminal. Output yang sama jadi enak buat manusia dan script.</title>
-      <description>Progress bar CLI kelihatan bagus di terminal, terus ikut nyampah pas output dipipe ke jq. Tulis JSON ke stdout, progress ke stderr, dan animasi cuma kalau stderr nyambung ke terminal. Output yang sama jadi enak buat manusia dan script.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-12-02</link>
-      <guid isPermaLink="false">builtbyhugo-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 12:15:51 GMT</pubDate>
     </item>
   </channel>
 </rss>

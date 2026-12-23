@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>API Go nerima JSON dengan field typo, request tetap lolos tapi nilainya kosong. Gua pakai DisallowUnknownFields di decoder buat endpoint yang kontraknya ketat. Kalau client sering nambah field, cek dulu risiko breaking change-nya.</title>
+      <description>API Go nerima JSON dengan field typo, request tetap lolos tapi nilainya kosong. Gua pakai DisallowUnknownFields di decoder buat endpoint yang kontraknya ketat. Kalau client sering nambah field, cek dulu risiko breaking change-nya.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-23</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 12:34:06 GMT</pubDate>
+    </item>
+    <item>
       <title>HTTP client Go buka koneksi baru terus pas response body nggak ditutup. Gua defer resp.Body.Close() setelah Do sukses. Kalau body kecil, baca sampai EOF biar koneksi bisa dipakai lagi. Untuk body besar, batasi read supaya nggak boros bandwidth.</title>
       <description>HTTP client Go buka koneksi baru terus pas response body nggak ditutup. Gua defer resp.Body.Close() setelah Do sukses. Kalau body kecil, baca sampai EOF biar koneksi bisa dipakai lagi. Untuk body besar, batasi read supaya nggak boros bandwidth.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-22</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-12-04</link>
       <guid isPermaLink="false">builtbyhugo-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 12:39:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dashboard polling tiap 10 detik, payload 200 KB padahal isinya jarang berubah. Pakai ETag dan balikin 304 kalau If-None-Match cocok. Ambil ETag dari versi data biar bisa cek sebelum render ulang JSON.</title>
-      <description>Dashboard polling tiap 10 detik, payload 200 KB padahal isinya jarang berubah. Pakai ETag dan balikin 304 kalau If-None-Match cocok. Ambil ETag dari versi data biar bisa cek sebelum render ulang JSON.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-12-03</link>
-      <guid isPermaLink="false">builtbyhugo-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:55:40 GMT</pubDate>
     </item>
   </channel>
 </rss>

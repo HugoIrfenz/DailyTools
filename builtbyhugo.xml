@@ -5,6 +5,13 @@
     <link>https://x.com/builtbyhugo</link>
     <description>Publishing feed for builtbyhugo.</description>
     <item>
+      <title>CSV export jalan lama dan user refresh berkali-kali. Gua stream rows ke response biar RAM tetap stabil, tapi set query timeout dan handle client disconnect. Kalau perlu retry atau audit, lebih aman generate file async lalu kasih download URL.</title>
+      <description>CSV export jalan lama dan user refresh berkali-kali. Gua stream rows ke response biar RAM tetap stabil, tapi set query timeout dan handle client disconnect. Kalau perlu retry atau audit, lebih aman generate file async lalu kasih download URL.</description>
+      <link>https://x.com/builtbyhugo?feed_date=2026-12-24</link>
+      <guid isPermaLink="false">builtbyhugo-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 12:48:15 GMT</pubDate>
+    </item>
+    <item>
       <title>API Go nerima JSON dengan field typo, request tetap lolos tapi nilainya kosong. Gua pakai DisallowUnknownFields di decoder buat endpoint yang kontraknya ketat. Kalau client sering nambah field, cek dulu risiko breaking change-nya.</title>
       <description>API Go nerima JSON dengan field typo, request tetap lolos tapi nilainya kosong. Gua pakai DisallowUnknownFields di decoder buat endpoint yang kontraknya ketat. Kalau client sering nambah field, cek dulu risiko breaking change-nya.</description>
       <link>https://x.com/builtbyhugo?feed_date=2026-12-23</link>
@@ -101,13 +108,6 @@
       <link>https://x.com/builtbyhugo?feed_date=2026-12-05</link>
       <guid isPermaLink="false">builtbyhugo-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 12:37:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Order udah ke-commit, proses keburu mati sebelum publish event. Simpan order &amp; row outbox di satu transaction Postgres. Worker kirim belakangan, consumer dedup pakai event ID. Crash sebelum outbox ditandai sent bisa bikin event kekirim dua kali.</title>
-      <description>Order udah ke-commit, proses keburu mati sebelum publish event. Simpan order &amp; row outbox di satu transaction Postgres. Worker kirim belakangan, consumer dedup pakai event ID. Crash sebelum outbox ditandai sent bisa bikin event kekirim dua kali.</description>
-      <link>https://x.com/builtbyhugo?feed_date=2026-12-04</link>
-      <guid isPermaLink="false">builtbyhugo-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 12:39:33 GMT</pubDate>
     </item>
   </channel>
 </rss>

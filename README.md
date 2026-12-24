@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSONL Tail](tools/jsonl-tail/README.md) | Print the last N validated JSON Lines records | Python 3.9+, no dependencies |
 | [JSONL Head](tools/jsonl-head/README.md) | Print the first N validated JSON Lines records | Python 3.9+, no dependencies |
 | [JSONL Group Count](tools/jsonl-group-count/README.md) | Count JSON Lines objects by a top-level scalar field | Python 3.9+, no dependencies |
 | [CSV Pivot](tools/csv-pivot/README.md) | Turn category values into columns grouped by a CSV key | Python 3.9+, no dependencies |

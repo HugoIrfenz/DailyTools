@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Required](tools/csv-required/README.md) | Report empty cells in selected CSV columns without printing values | Python 3.9+, no dependencies |
 | [JSONL Rename](tools/jsonl-rename/README.md) | Rename one top-level key in JSON Lines objects | Python 3.9+, no dependencies |
 | [JSONL Tail](tools/jsonl-tail/README.md) | Print the last N validated JSON Lines records | Python 3.9+, no dependencies |
 | [JSONL Head](tools/jsonl-head/README.md) | Print the first N validated JSON Lines records | Python 3.9+, no dependencies |

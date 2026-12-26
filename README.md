@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV to Markdown](tools/csv-to-markdown/README.md) | Convert rectangular CSV into a Markdown pipe table | Python 3.9+, no dependencies |
 | [JSONL Add Field](tools/jsonl-add-field/README.md) | Append a constant JSON value under a new top-level key | Python 3.9+, no dependencies |
 | [JSONL Field Values](tools/jsonl-field-values/README.md) | Extract a top-level field from each JSON Lines object as JSON values | Python 3.9+, no dependencies |
 | [CSV Required](tools/csv-required/README.md) | Report empty cells in selected CSV columns without printing values | Python 3.9+, no dependencies |

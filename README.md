@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSONL Explode](tools/jsonl-explode/README.md) | Expand a top-level array field into separate JSON Lines objects | Python 3.9+, no dependencies |
 | [Text Slug](tools/text-slug/README.md) | Convert UTF-8 lines to lowercase ASCII slugs | Python 3.9+, no dependencies |
 | [CSV to Markdown](tools/csv-to-markdown/README.md) | Convert rectangular CSV into a Markdown pipe table | Python 3.9+, no dependencies |
 | [JSONL Add Field](tools/jsonl-add-field/README.md) | Append a constant JSON value under a new top-level key | Python 3.9+, no dependencies |

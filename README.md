@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Key Check](tools/csv-key-check/README.md) | Report repeated CSV keys by record number | Python 3.9+, no dependencies |
 | [CSV Column Lines](tools/csv-column-lines/README.md) | Extract a named CSV column as plain text lines | Python 3.9+, no dependencies |
 | [JSONL Drop Field](tools/jsonl-drop-field/README.md) | Remove a required top-level field from JSON Lines objects | Python 3.9+, no dependencies |
 | [JSONL Explode](tools/jsonl-explode/README.md) | Expand a top-level array field into separate JSON Lines objects | Python 3.9+, no dependencies |

@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [CSV Column Width](tools/csv-column-width/README.md) | Report maximum character length per CSV column | Python 3.9+, no dependencies |
 | [JSONL Index](tools/jsonl-index/README.md) | Add source line numbers to JSON Lines objects | Python 3.9+, no dependencies |
 | [CSV Key Check](tools/csv-key-check/README.md) | Report repeated CSV keys by record number | Python 3.9+, no dependencies |
 | [CSV Column Lines](tools/csv-column-lines/README.md) | Extract a named CSV column as plain text lines | Python 3.9+, no dependencies |

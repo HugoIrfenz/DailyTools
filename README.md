@@ -10,6 +10,7 @@ A growing collection of practical utilities by [Hugo Syarof](https://github.com/
 
 | Tool | What it does | Runtime |
 | --- | --- | --- |
+| [JSONL Null Count](tools/jsonl-null-count/README.md) | Count present and explicit null values per top-level key | Python 3.9+, no dependencies |
 | [CSV Empty Count](tools/csv-empty-count/README.md) | Count exactly empty cells per CSV column | Python 3.9+, no dependencies |
 | [File Signature](tools/file-signature/README.md) | Identify selected formats from leading file bytes | Python 3.9+, no dependencies |
 | [JSONL Key Frequency](tools/jsonl-key-frequency/README.md) | Count top-level key occurrences in JSON Lines objects | Python 3.9+, no dependencies |
